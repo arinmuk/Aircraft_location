@@ -9,7 +9,7 @@ from urllib.parse import quote_plus
 from flask import Flask, Response, jsonify, request, send_file
 from pymongo import MongoClient
 from pymongo.errors import PyMongoError
-from config import cloudM,cloudMpassword
+
 # Set these as Heroku config vars (never put them in the code)
 MONGO_USER = os.environ["MONGO_USER"]
 MONGO_PASSWORD = os.environ["MONGO_PASSWORD"]
